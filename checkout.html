@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopHub | Checkout</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">ShopHub</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="cart.html">
+<i class="fa-solid fa-cart-shopping"></i>
+<span id="cart-count">0</span>
+</a></li>
+
+<li><a href="about.html">About</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="checkout-page">
+
+<h1>Checkout</h1>
+
+<form id="checkout-form">
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+placeholder="Phone Number"
+required>
+
+<textarea
+placeholder="Delivery Address"
+rows="5"
+required></textarea>
+
+<select required>
+
+<option value="">Select Payment Method</option>
+
+<option>Cash on Delivery</option>
+
+<option>UPI</option>
+
+<option>Credit Card</option>
+
+<option>Debit Card</option>
+
+</select>
+
+<h2 id="checkout-total">
+Total Amount : ₹0
+</h2>
+
+<button
+type="submit"
+class="btn">
+
+Place Order
+
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 ShopHub | Designed by Ammu
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+
+document.getElementById("checkout-form")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("🎉 Order Placed Successfully!\n\nThank you for shopping with ShopHub.");
+
+localStorage.removeItem("cart");
+
+window.location.href="index.html";
+
+});
+
+</script>
+
+</body>
+</html>
